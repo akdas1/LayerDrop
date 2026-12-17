@@ -33,7 +33,7 @@ Download the [latest release](https://github.com/akdas1/LayerDrop/releases) here
 4. Restart After Effects.
 
 ### Option 2: Manual Installation
-Copy the script file into After Effects' `ScriptUI Panels` folder:
+Copy the script file into After Effects `ScriptUI Panels` folder:
 
 * **Windows:**
   `C:\Program Files\Adobe\Adobe After Effects <version>\Support Files\Scripts\ScriptUI Panels\`
