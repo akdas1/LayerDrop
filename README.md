@@ -47,8 +47,7 @@ Copy the script file into After Effects' `ScriptUI Panels` folder:
     `Adjust` &nbsp;`Null` &nbsp;`Solid` &nbsp;`Frame` &nbsp;`Camera`
 
 ## Help
-
-Feel free to open an [issue ticket](https://github.com) if you have problems with the script. I'll do my best to look into it.
+Feel free to open an [issue ticket](https://github.com/akdas1/LayerDrop/issues) if you have problems with the script. I'll do my best to look into it.
 
 ## Version History
 
