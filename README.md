@@ -7,6 +7,8 @@ A lightweight, open-source ScriptUI panel for fast, clutter-free layer creation 
 
 LayerDrop is a dockable panel built to speed up workflows, letting you add the most essential layers with one click without digging through menus or memorizing keyboard shortcuts.
 
+<img src="preview.png" alt="LayerDrop Panel" width="357">
+
 ### Supported Layers
 
 * Adjustment: including One Frames
