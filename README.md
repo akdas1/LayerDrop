@@ -58,10 +58,10 @@ Feel free to [open an issue](https://github.com/akdas1/LayerDrop/issues) if you 
 
 ## Version History
 
-### v1.0 Initial Release  .✦ ⋆
+### v1.0 Initial Release .✦ ⋆
 
 Added primary buttons: **Adjustment, Null, Solids, Frames, and Camera** built on Adobe's Scripting API and Layer Collection methods.
 
-## .✦ ⋆ License
+## ✦ License
 
 Released under the [MIT License](LICENSE). This script is provided "as is" without any warranty; use at your own risk.
